@@ -1,12 +1,15 @@
-<!--
-This file becomes your GitHub profile page once the skirberg/skirberg repo is public.
-It is empty on purpose: write it in your own words.
+# Sami Kirberg
 
-What the strongest founder and engineer profiles have in common:
-- one to three short lines
-- links to what you are building and where to find you
-- no stat cards, badge walls, skill icon grids, typing animations or visitor counters
+[Tickerz](https://tickerz.com): everything gets a ticker.
 
-When it reads right:
-  gh repo edit skirberg/skirberg --visibility public --accept-visibility-change-consequences
--->
+[Tock](https://tock.tickerz.com): a language that doesn't say anything.
+
+[Monte](https://monte.markets): statistics, one idea at a time.
+
+[Leadersheet](https://leadersheet.io): learn leadership by doing.
+
+[psst](https://psst.miami): the right move at the right hour in Miami.
+
+[Truffle](https://truffle.city): land value per acre across Florida, lot by lot.
+
+[samikirberg.com](https://samikirberg.com) · [the record](record/)

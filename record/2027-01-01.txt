@@ -1,0 +1,7 @@
+Public repositories and the newest commit of each, read on 2027-01-01.
+A commit's hash covers every file and every commit before it.
+
+5f8389345539a703b843a108b045b404c8bcc6ee  https://github.com/skirberg/monte
+68f0463f6a6ed9eb6f6b820af13c456d0920c67f  https://github.com/skirberg/leadersheet
+f6ee7ab54da7a5308b99bb08f1503385290a5351  https://github.com/tickerzhq/tock
+530e984631cfc8aa52902f1b5211a27aac54c531  https://github.com/tickerzhq/tickerz-open
